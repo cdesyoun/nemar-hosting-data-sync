@@ -1,0 +1,39 @@
+{
+  "entry": {
+    "0": {
+      "id": "nm000103",
+      "created": "2025-10-09 09:04:56",
+      "uploader": "Seyed Yahya Shirazi",
+      "latestSnapshot": "1.0.0",
+      "name": "Healthy Brain Network EEG - Not for Commercial Use",
+      "publishDate": "2025-10-09 09:04:56",
+      "onBrainlife": 0,
+      "sessionsNum": 0,
+      "file_size": 289938407424,
+      "byte_size_format": "270 GB",
+      "totalFiles": 17615,
+      "participants": 447,
+      "age_min": 5,
+      "age_max": 21,
+      "BIDSVersion": "1.9.0",
+      "License": "CC-BY-NC-SA 4.0",
+      "Authors": "Seyed Yahya Shirazi, Alexandre Franco, Maur\u00edcio Scopel Hoffmann, Nathalia B. Esper, Dung Truong, Arnaud Delorme, Michael Milham, Scott Makeig",
+      "Acknowledgements": "We thank the participants and their families for their time and effort. We also thank the NeuroScience Gateway team for providing computational resources.",
+      "HowToAcknowledge": "Please cite the following papers when using this dataset: https://dx.doi.org/10.1038/sdata.2017.181, https://dx.doi.org/10.1038/sdata.2017.40",
+      "Funding": "See https://childmind.org/science/global-open-science/healthy-brain-network/#donors",
+      "ReferencesAndLinks": "https://dx.doi.org/10.1038/sdata.2017.181<br/>https://dx.doi.org/10.1038/sdata.2017.40<br/>add_BIDS_sdata_DOI_here",
+      "DatasetDOI": "10.5281/zenodo.17306881",
+      "EthicsApprovals": [
+        "Chesapeake Institutional Review Board"
+      ],
+      "tasks": "DespicableMe, DiaryOfAWimpyKid, FunwithFractals, RestingState, ThePresent, contrastChangeDetection, seqLearning6target, seqLearning8target, surroundSupp, symbolSearch",
+      "HEDVersion": "",
+      "modalities": "emg",
+      "readme": "## Overview\nThis is **NOT for Commercial-Use Release** of HBN-EEG, the EEG and (soon-released) Eye-Tracking Section of the Child Mind Network Healthy Brain Network (HBN) Project, curated into the Brain Imaging Data Structure (BIDS) format. This dataset is part of a larger initiative to advance the understanding of child and adolescent mental health through collecting and analyzing neuroimaging, behavioral, and genetic data (Alexander et al., Sci Data 2017).\n## Data Description\nThis dataset comprises electroencephalogram (EEG) data and behavioral responses collected during EEG experiments from participants involved in the HBN project.\n### Contents\n* **EEG Data:** High-resolution EEG recordings capture a wide range of neural activity during various tasks.\n* **Behavioral Responses:** Participant responses during EEG tasks, including reaction times and accuracy. This data was originally recorded within the behavior directory of the HBN data. This data is now included with the EEG data within the_events. tsv` files.\n\n### Special Features\n* **Hierarchical Event Descriptors (HED):** Events, including the original EEG events and the included behavioral events, have clear explanations, including proper HED annotation suitable for systematic meta and mega analysis of the data.\n* **P-Factor, Attention, Internalization and Externalization:** Derived from behavioral questionnaires, these factors provide valuable insights into the internalizing and externalizing behaviors of participants, adding a rich layer of psychological interpretation to the EEG and behavioral data.\n* **Data quality and availability:** We performed minimal quality control to ensure that the data was not corrupted, each task had its necessary events, and was ready for preprocessing. The results of this quality control are available in the `participants.tsv` file.\n\n## Copyright and License\nThis dataset is licensed under the non-commercial version of the Creative Common Attributions version 4.0 license (CC BY NC SA 4.0) based on the participant's consent. Subjects (or their legal gurdians) did NOT provide consent for their data to be used for any commercial pourposes.\n\n## Acknowledgments\nWe would like to express our gratitude to all participants and their families, whose contributions have made this project possible. We also thank our dedicated team of researchers and clinicians for their efforts in collecting, processing, and curating this data.\n",
+      "local_dataset": 1,
+      "processed": 0,
+      "hedAnnotation": 0
+    }
+  },
+  "success": true
+}
